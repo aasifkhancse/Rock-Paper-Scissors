@@ -38,25 +38,25 @@ Note: In all other combinations, the computer wins.
 
 1. Clone the Repository
 
-```git clone https://github.com/aasifkhancse/Rock_Paper_Scissors.git```
+```git clone https://github.com/aasifkhancse/Rock-Paper-Scissors.git```
 
 2. Navigate to the Project Directory
 
-```cd Rock_Paper_Scissors```
+```cd Rock-Paper-Scissors```
 
 3. Compile the Program
 
-```gcc main.c -o main```
+```gcc main.c -o game```
 
 4. Execute the Program
 
 Linux / macOS:
 
-```./main```
+```./game```
 
 Windows:
 
-```main.exe```
+```game.exe```
 
 💻 Sample Output
 
@@ -72,7 +72,7 @@ User win because User Rock and computer Scissors
 
 📂 Project Structure
 ```
-Rock_Paper_Scissors/
+Rock-Paper-Scissors/
 │
 ├── main.c
 ├── README.md
