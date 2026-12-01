@@ -25,13 +25,13 @@ Concepts Implemented
 - User Input ("scanf()")
 
 🎯 Game Rules
-
+```
 User Choice| Computer Choice| Winner
 Rock| Scissors| User
 Paper| Rock| User
 Scissors| Paper| User
 Same Choice| Same Choice| Draw
-
+```
 Note: In all other combinations, the computer wins.
 
 🚀 How to Run the Project
